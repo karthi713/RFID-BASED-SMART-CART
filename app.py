@@ -3,7 +3,7 @@ import requests
 import json
 from datetime import datetime
 from collections import defaultdict
-from streamlit_autorefresh import st_autorefresh
+import time
 
 # Page config for mobile responsiveness
 st.set_page_config(
@@ -12,9 +12,6 @@ st.set_page_config(
     layout="centered",
     initial_sidebar_state="collapsed"
 )
-
-# Auto-refresh every 5 seconds
-count = st_autorefresh(interval=5000, key="datarefresh")
 
 # ThingSpeak configuration
 CHANNEL_ID = "3312720"
